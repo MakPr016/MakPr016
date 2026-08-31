@@ -16,7 +16,7 @@ Currently, I'm working on scalable backend systems, outcome-based education tool
 `Docker` `Azure` `GitHub Actions` `PyTorch`
 
 ## Connect :
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/mayank-kumar-singh-dev/) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-kumar-singh-dev/) 
 # GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=MakPr016&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=MakPr016&theme=dark&hide_border=false)<br/>

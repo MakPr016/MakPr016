@@ -17,7 +17,14 @@ Currently, I'm working on scalable backend systems, outcome-based education tool
 
 ## Connect :
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayank-kumar-singh-dev/) 
-# GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=MakPr016&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=MakPr016&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=MakPr016&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## GitHub Stats
+
+<p align="center">
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=MakPr016&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MakPr016&layout=compact&langs_count=6&hide=css,html,php,hack&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+</p>
+
+<p align="center">
+<img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=MakPr016&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" />
+</p>

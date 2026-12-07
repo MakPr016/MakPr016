@@ -28,7 +28,7 @@ Currently, I'm working on scalable backend systems, outcome-based education tool
 
 <p align="center">
 <img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=MakPr016&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MakPr016&layout=compact&exclude_repo=unity,avatars&langs_count=6&hide=css,html,php,hack&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MakPr016&layout=compact&exclude_repo=unity,avatars&langs_count=6&hide=css,html,php,hack,ejs&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
 </p>
 
 <p align="center">
